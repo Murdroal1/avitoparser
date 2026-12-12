@@ -1,0 +1,58 @@
+# Browser profiles & cache
+.browser/
+
+# Build outputs
+bin/
+build/bin/
+*.exe
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/*
+!frontend/dist/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Runtime state / data files (личные данные и состояние сканов)
+data/*
+!data/.gitkeep
+
+# Личный конфиг (в репозитории лежит только config.example.json)
+config.json
+
+# Superpowers brainstorm server local state
+.superpowers/brainstorm/.last-port
+.superpowers/brainstorm/.last-token
+.superpowers/brainstorm/live/state/
+# Внутренние планы/спеки/ledger — не публикуем в GitHub, но держим локально
+plans/
+docs/superpowers/
+.ledger/
+.superpowers/
+# Wails generated
+frontend/package.json.md5
+data/cookies.txt
+*.syso
+
+
+# Playwright MCP artifacts
+.playwright-mcp/
+
+# Local design references and prototypes (не часть приложения)
+design-playground/
+Кастомизация/
+
+# Внутренний статус проекта — личные данные, никогда не публиковать
+STATUS.md
+status.md
